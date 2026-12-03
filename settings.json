@@ -1,0 +1,142 @@
+{
+  "name": "Ramukaka",
+  "bot-account": {
+    "username": "Ramukaka",
+    "password": "",
+    "type": "offline"
+  },
+  "server": {
+    "ip": "FERNOXMC.aternos.me",
+    "port": 21933,
+    "version": "",
+    "try-creative": false
+  },
+  "position": {
+    "enabled": true,
+    "x": 0,
+    "y": 100,
+    "z": 0
+  },
+  "utils": {
+    "auto-auth": {
+      "enabled": true,
+      "password": "chalol78"
+    },
+    "anti-afk": {
+      "enabled": true,
+      "sneak": true
+    },
+    "chat-messages": {
+      "enabled": true,
+      "repeat": true,
+      "repeat-delay": 20,
+      "messages": [
+      "messages": [
+    "Aluu leeloooo",
+    "muuu khol bilii",
+    "NoX SUPREME tum sab ka baap ha geo",
+    "Welcome to Free Nox SMP",
+    "Sar pe",
+    "Modi ke ghar pe",
+    "Pouay aaye",
+    "Bande da Uttar ban ja aaram dian charhde",
+    "Aur ek cookie khush rahe",
+    "Aray ye to hai hi nahi",
+    "Anday garam anday!",
+    "Garam samosay!",
+    "Oye hoye hoye!",
+    "Wah ustad wah!",
+    "Aye haye, kya kar diya!",
+    "Ye bik gayi hai Gormint!",
+    "Mujhe kyun toda?",
+    "Abhi maza aayega na bhidu!",
+    "Control Uday, control!",
+    "O tera pyo!",
+    "Chal oye, shabash!",
+    "Paaji, tussi great ho!",
+    "Acha ji, aisa kya?",
+    "Kya baat hai, kya baat hai!",
+    "Oye hoye, balle balle!",
+    "Kithay reh gaya si?",
+    "Mainu ki pata!",
+    "Toba toba, sara mood kharab kar diya!",
+    "Bhago bhago, Sher aaya!",
+    "Arey kehna kya chahte ho?",
+    "Ek number!",
+    "Scene on hai boss!",
+    "Bas kar paglay, rulaye ga kya!",
+    "Moye moye!",
+    "Skill issue hai bhai!",
+    "Kya majboori thi?",
+    "Chal jhoota!",
+    "Aaja meri gaari mein baith ja!",
+    "Full moj masti!",
+    "Is sajjan ko kya takleef hai bhai?",
+    "Arey bhai bhai bhai!",
+    "Ye kya bawaseer bana diye ho?",
+    "Guru, ho ja shuru!",
+    "Maaro mujhe maaro!",
+    "Thoda sa bhi sharam hai?",
+    "Ye sab kya dekhna pad raha hai!",
+    "Ruko zara, sabar karo!",
+    "Jal lijiye, thanda hai!",
+    "Abey sale!",
+    "Emotional damage!",
+    "Hum pe toh hai hi 9!",
+    "System hang ho gaya bhai!",
+    "Papa ki pari!",
+    "Bhagwan ka diya sab kuch hai!",
+    "Bas kar bhai, kitna hasayega!"
+]
+        
+      ]
+    },
+    "chat-log": true,
+    "auto-reconnect": true,
+    "auto-reconnect-delay": 2000,
+    "max-reconnect-delay": 120000
+  },
+  "movement": {
+    "enabled": true,
+    "circle-walk": {
+      "enabled": true,
+      "radius": 4,
+      "speed": 3000
+    },
+    "look-around": {
+      "enabled": true,
+      "interval": 5000
+    },
+    "random-jump": {
+      "enabled": true,
+      "interval": 10000
+    }
+  },
+  "modules": {
+    "avoidMobs": true,
+    "combat": true,
+    "beds": false,
+    "chat": true,
+    "console-commands": true
+  },
+  "combat": {
+    "attack-mobs": true,
+    "auto-eat": true
+  },
+  "beds": {
+    "pick-up-day": false,
+    "place-night": false
+  },
+  "discord": {
+    "enabled": false,
+    "webhookUrl": "YOUR_DISCORD_WEBHOOK_URL_HERE",
+    "events": {
+      "connect": true,
+      "disconnect": true,
+      "chat": false
+    }
+  },
+  "chat": {
+    "respond": true
+  }
+}
